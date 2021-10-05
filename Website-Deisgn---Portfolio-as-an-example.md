@@ -48,6 +48,12 @@ Measuring success
 
 ## Engineering the Smooth experience
 
-Simple to navigate?
+Easy to search
+- Page titles and descriptions, provide keywords
 
-Can use on a variety of devices?
+Information architecture
+- Simple to navigate?
+- Easy for (Google) to see and understand - SEO
+
+From everywhere
+- Can use on a variety of devices and browser?

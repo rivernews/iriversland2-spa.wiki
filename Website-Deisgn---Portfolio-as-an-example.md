@@ -22,7 +22,7 @@ Creating good-fit conversation and decrease mismatch reach out to < 1 per month.
 A good fit is
 - Experience level, years of experience matches my expectation and target: e.g. early (0-2), mid (2-5) or senior (4~10) career.
 - Expertise skillset I'm in, with skillsets that I'm not expert but seeking for growth in.
-- Job functionality like Full Stack, Frontend, Data Engineer, DevOps etc, which matches what I'm looking for next
+- Job functionality like Full Stack, Frontend, Data Engineer, DevOps etc. What matches what I'm looking for next?
 - Company size, status support
 - Culture
 - Project & product, the job nature

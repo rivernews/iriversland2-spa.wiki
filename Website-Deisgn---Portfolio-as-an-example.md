@@ -8,6 +8,16 @@ Let's see
 - Create interviews and conversation!
 - Land offers!
 
+The goal should be
+- Measurable
+- Time bounded
+
+Example
+
+```
+The website introduces what I do, my relevant experience and what I'm looking for. The goal is to create interview or networking conversations after recruiter browsing the site and have a good grasps of my qualification and motivation to the position they are recruiting for.  
+```
+
 ## Know your audience - recruiter, hiring manager, etc
 
 Starting from

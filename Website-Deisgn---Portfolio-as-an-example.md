@@ -1,0 +1,32 @@
+Courtesy to [Google OnAir session](https://growonair.withgoogle.com/events/design_an_engaging_website_for_your_business/watch?talk=video).
+
+## Planning for the website's goal
+
+Let's see
+- Build brand
+- Attract employers
+- Land offers!
+
+## Know your audience - recruiter, hiring manager, etc
+
+Starting from
+- How they act
+    - Usually scan Resume or LinkedIn profile first; won't jump to personal detail like portfolio until advanced in hiring process
+- How thy think
+- Live
+    - Nation they live, company size they recruit for
+
+Build a recruiter persona
+- What motivates them
+- How do they feel about tech?
+- What would they say about your experience and qualification?
+
+Measuring success
+- Website traffic - how they found you, via LinkedIn, some database, or via this portfolio?
+- Google analytics
+
+## Engineering the Smooth experience
+
+Simple to navigate?
+
+Can use on a variety of devices?
